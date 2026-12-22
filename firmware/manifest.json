@@ -739,6 +739,321 @@
      "sha256": "bc1ca41388367a8ab80f62c8a21a7b1cf77aff4f2b678ce5650d98e603d4cf64"
     }
    ]
+  },
+  {
+   "id": "rune-link-t-dongle-c5",
+   "name": "Rune Link: LilyGo T-Dongle C5",
+   "chip": "esp32c5",
+   "console": "usbjtag",
+   "untested": false,
+   "screen": true,
+   "sd": false,
+   "gps": false,
+   "role": "rune-link",
+   "notes": "Holds your boards' Bluetooth links for Rune and raises the phone hotspot. Rune Link only.",
+   "firmware": "rune-link",
+   "link": "lilygo-t-dongle-c5",
+   "hardware": [
+    "lilygo-t-dongle-c5"
+   ],
+   "bundle": false,
+   "minFlash": 4194304,
+   "version": "0.5.0",
+   "flash": {
+    "mode": "dio",
+    "freq": "80m",
+    "size": "4MB"
+   },
+   "files": [
+    {
+     "address": 8192,
+     "path": "rune-link/rune-link-t-dongle-c5/bootloader.bin",
+     "kind": "bootloader",
+     "size": 14672,
+     "sha256": "620567d403864e7c3fcdcfe35e7f8c18b12afd497c49f10f88322fc4691c267f"
+    },
+    {
+     "address": 32768,
+     "path": "rune-link/rune-link-t-dongle-c5/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "5295e8c42d6fb5f95e4e8a185932c6191d27cfc5078322475347e40e71af815a"
+    },
+    {
+     "address": 65536,
+     "path": "rune-link/rune-link-t-dongle-c5/rune-link.bin",
+     "kind": "app",
+     "size": 1293744,
+     "sha256": "2af48ed9089a8a06c7b556c1e43dbddf6e847572b20efd453d1a5464b0793de0"
+    }
+   ]
+  },
+  {
+   "id": "rune-link-t-dongle-s3",
+   "name": "Rune Link: LilyGo T-Dongle S3",
+   "chip": "esp32s3",
+   "console": "usbjtag",
+   "untested": false,
+   "screen": true,
+   "sd": false,
+   "gps": false,
+   "role": "rune-link",
+   "notes": "Holds your boards' Bluetooth links for Rune and raises the phone hotspot. Rune Link only.",
+   "firmware": "rune-link",
+   "link": "lilygo-t-dongle-s3",
+   "hardware": [
+    "lilygo-t-dongle-s3"
+   ],
+   "bundle": false,
+   "minFlash": 4194304,
+   "version": "0.5.0",
+   "flash": {
+    "mode": "dio",
+    "freq": "80m",
+    "size": "4MB"
+   },
+   "files": [
+    {
+     "address": 0,
+     "path": "rune-link/rune-link-t-dongle-s3/bootloader.bin",
+     "kind": "bootloader",
+     "size": 13664,
+     "sha256": "d27284235d1b57059d658ab5ba938e19f153b17f78a2aba8165612fe78f710ac"
+    },
+    {
+     "address": 32768,
+     "path": "rune-link/rune-link-t-dongle-s3/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "5295e8c42d6fb5f95e4e8a185932c6191d27cfc5078322475347e40e71af815a"
+    },
+    {
+     "address": 65536,
+     "path": "rune-link/rune-link-t-dongle-s3/rune-link.bin",
+     "kind": "app",
+     "size": 1003632,
+     "sha256": "ab9b18f4b98fbf36de8f4365b7db6a07c23e776e9ce418a71f59cc9ec6ba32d1"
+    }
+   ]
+  },
+  {
+   "id": "rune-link-xiao-c5",
+   "name": "Rune Link: Seeed XIAO ESP32-C5",
+   "chip": "esp32c5",
+   "console": "usbjtag",
+   "untested": false,
+   "screen": false,
+   "sd": false,
+   "gps": false,
+   "role": "rune-link",
+   "notes": "Holds your boards' Bluetooth links for Rune and raises the phone hotspot. Rune Link only.",
+   "firmware": "rune-link",
+   "link": "xiao-esp32c5",
+   "hardware": [
+    "xiao-c5-node"
+   ],
+   "bundle": false,
+   "minFlash": 4194304,
+   "version": "0.5.0",
+   "flash": {
+    "mode": "dio",
+    "freq": "80m",
+    "size": "4MB"
+   },
+   "files": [
+    {
+     "address": 8192,
+     "path": "rune-link/rune-link-xiao-c5/bootloader.bin",
+     "kind": "bootloader",
+     "size": 14672,
+     "sha256": "144d35585fccd3d6ec11248ae51cafbbea5b77b358585dfa817e7f4cc3bd0f4e"
+    },
+    {
+     "address": 32768,
+     "path": "rune-link/rune-link-xiao-c5/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "5295e8c42d6fb5f95e4e8a185932c6191d27cfc5078322475347e40e71af815a"
+    },
+    {
+     "address": 65536,
+     "path": "rune-link/rune-link-xiao-c5/rune-link.bin",
+     "kind": "app",
+     "size": 1276144,
+     "sha256": "7c7d336cc5baac49cbe4be93574b3d73c59ee88b603f3cdeea5349c47ad0ae2d"
+    }
+   ]
+  },
+  {
+   "id": "rune-link-xiao-s3",
+   "name": "Rune Link: Seeed XIAO ESP32-S3",
+   "chip": "esp32s3",
+   "console": "usbjtag",
+   "untested": false,
+   "screen": false,
+   "sd": false,
+   "gps": false,
+   "role": "rune-link",
+   "notes": "Holds your boards' Bluetooth links for Rune and raises the phone hotspot. Rune Link only.",
+   "firmware": "rune-link",
+   "link": "xiao-esp32s3",
+   "hardware": [],
+   "bundle": false,
+   "minFlash": 4194304,
+   "version": "0.5.0",
+   "flash": {
+    "mode": "dio",
+    "freq": "80m",
+    "size": "4MB"
+   },
+   "files": [
+    {
+     "address": 0,
+     "path": "rune-link/rune-link-xiao-s3/bootloader.bin",
+     "kind": "bootloader",
+     "size": 13664,
+     "sha256": "2e7cb853433895d476c9fe671c77407c30d2af1c61d8f19dc8c9fa29fa9729a9"
+    },
+    {
+     "address": 32768,
+     "path": "rune-link/rune-link-xiao-s3/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "5295e8c42d6fb5f95e4e8a185932c6191d27cfc5078322475347e40e71af815a"
+    },
+    {
+     "address": 65536,
+     "path": "rune-link/rune-link-xiao-s3/rune-link.bin",
+     "kind": "app",
+     "size": 984512,
+     "sha256": "46beb1de75275b158bb792db1da96d0329447d10c5d66fef9a68ac1f9c0e5a89"
+    }
+   ]
+  },
+  {
+   "id": "rune-link-bundle-t-dongle-c5",
+   "name": "Rune Link + Sigil bundle: LilyGo T-Dongle C5",
+   "chip": "esp32c5",
+   "console": "usbjtag",
+   "untested": false,
+   "screen": true,
+   "sd": false,
+   "gps": false,
+   "role": "rune-link",
+   "notes": "Rune Link and sigil-sense in one image; Rune switches the dongle between them. Starts as Rune Link. Needs 16 MB of flash.",
+   "firmware": "rune-link",
+   "link": "lilygo-t-dongle-c5",
+   "hardware": [
+    "lilygo-t-dongle-c5"
+   ],
+   "bundle": true,
+   "minFlash": 16777216,
+   "version": "0.5.0 + sigil-sense 1.1",
+   "flash": {
+    "mode": "dio",
+    "freq": "80m",
+    "size": "16MB"
+   },
+   "files": [
+    {
+     "address": 8192,
+     "path": "rune-link/rune-link-bundle-t-dongle-c5/bootloader.bin",
+     "kind": "bootloader",
+     "size": 14672,
+     "sha256": "8cc728428fc9e2a4843722e4fff8576ec1be1948591d0ad0334127f2670737d8"
+    },
+    {
+     "address": 32768,
+     "path": "rune-link/rune-link-bundle-t-dongle-c5/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "814d91d728fca3e01c6606667db7f688acdf7c77426161b1107052a30e0dafd3"
+    },
+    {
+     "address": 65536,
+     "path": "rune-link/rune-link-bundle-t-dongle-c5/ota_data_initial.bin",
+     "kind": "otadata",
+     "size": 8192,
+     "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+     "address": 131072,
+     "path": "rune-link/rune-link-bundle-t-dongle-c5/rune-link.bin",
+     "kind": "app",
+     "size": 1303152,
+     "sha256": "f19960551daac39bf4428b5208100e7e5b9424c9e1b5ca79027f39db8a8193e1"
+    },
+    {
+     "address": 2228224,
+     "path": "rune-link/rune-link-bundle-t-dongle-c5/sigil-sense.bin",
+     "kind": "app",
+     "size": 1632544,
+     "sha256": "aa37b50f72c9bff89b265f4017d500dab8944383cb325cf62ae2cce4c8a2d5ac"
+    }
+   ]
+  },
+  {
+   "id": "rune-link-bundle-t-dongle-s3",
+   "name": "Rune Link + Sigil bundle: LilyGo T-Dongle S3",
+   "chip": "esp32s3",
+   "console": "usbjtag",
+   "untested": false,
+   "screen": true,
+   "sd": false,
+   "gps": false,
+   "role": "rune-link",
+   "notes": "Rune Link and sigil-sense in one image; Rune switches the dongle between them. Starts as Rune Link. Needs 16 MB of flash.",
+   "firmware": "rune-link",
+   "link": "lilygo-t-dongle-s3",
+   "hardware": [
+    "lilygo-t-dongle-s3"
+   ],
+   "bundle": true,
+   "minFlash": 16777216,
+   "version": "0.5.0 + sigil-sense 1.1",
+   "flash": {
+    "mode": "dio",
+    "freq": "80m",
+    "size": "16MB"
+   },
+   "files": [
+    {
+     "address": 0,
+     "path": "rune-link/rune-link-bundle-t-dongle-s3/bootloader.bin",
+     "kind": "bootloader",
+     "size": 13664,
+     "sha256": "ffd205c2807210c0b9e94fb307d6b9f224982a52ee192b71eb43e8c8a44406ae"
+    },
+    {
+     "address": 32768,
+     "path": "rune-link/rune-link-bundle-t-dongle-s3/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "814d91d728fca3e01c6606667db7f688acdf7c77426161b1107052a30e0dafd3"
+    },
+    {
+     "address": 65536,
+     "path": "rune-link/rune-link-bundle-t-dongle-s3/ota_data_initial.bin",
+     "kind": "otadata",
+     "size": 8192,
+     "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+     "address": 131072,
+     "path": "rune-link/rune-link-bundle-t-dongle-s3/rune-link.bin",
+     "kind": "app",
+     "size": 1014096,
+     "sha256": "67d7dec983f00495179b7c69725b882a6ac0c71c4a6367c6fb2dd41eb8edd3ca"
+    },
+    {
+     "address": 2228224,
+     "path": "rune-link/rune-link-bundle-t-dongle-s3/sigil-sense.bin",
+     "kind": "app",
+     "size": 1284784,
+     "sha256": "58addfbe21e6ff175a3011feb493327239d9749319e085711fa9b6775d6594c6"
+    }
+   ]
   }
- ]
+ ],
+ "runeLink": "0.5.0"
 }
