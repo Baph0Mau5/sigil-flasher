@@ -1,6 +1,6 @@
 {
  "version": "1.2",
- "built": "2026-12-25T09:10:07+00:00",
+ "built": "2026-12-25T10:04:04+00:00",
  "boards": [
   {
    "id": "awok-dual-c5-touch",
@@ -25,7 +25,7 @@
      "path": "awok-dual-c5-touch/bootloader.bin",
      "kind": "bootloader",
      "size": 21904,
-     "sha256": "5ac567752c3136d9a27af19aa59108d1d51d22cac6cdb679ba4d71540e16adf8"
+     "sha256": "e987ee4da8e6f34be0659d66f677a1e6382c4aeb23d45e59714278ec22dd7102"
     },
     {
      "address": 32768,
@@ -46,7 +46,7 @@
      "path": "awok-dual-c5-touch/app.bin",
      "kind": "app",
      "size": 1627856,
-     "sha256": "6d68eef77e768c543b52e602c08f75925d1a89fd4194da2372a0a7f15a536df0"
+     "sha256": "9a79e8b8d8af7e4022d7f2f06c7e2b66fdf3ceea514adfd990dbc83407421998"
     }
    ]
   },
@@ -73,7 +73,7 @@
      "path": "awok-dual-c5-touch-f0/bootloader.bin",
      "kind": "bootloader",
      "size": 21904,
-     "sha256": "3e27ffb579071991e30650027663a9817f5f458fa3fcda6d5da14406222cff9f"
+     "sha256": "0774bb56b3c6ee5de7194f4de4c18be6b70d1c74726077959b55329c59515536"
     },
     {
      "address": 32768,
@@ -94,7 +94,7 @@
      "path": "awok-dual-c5-touch-f0/app.bin",
      "kind": "app",
      "size": 1423264,
-     "sha256": "1cf0a35aa23df6a6bfd9e92f7bbcd681017d1954c29361cfeb4d5ed423f583ed"
+     "sha256": "a07e59645711a238d16b982f0262a0e7925d375c56713500e07d305c010e2abf"
     }
    ]
   },
@@ -121,7 +121,7 @@
      "path": "awok-dual-c5-mini/bootloader.bin",
      "kind": "bootloader",
      "size": 21904,
-     "sha256": "71bc110746ab4777baaa2781013ed122add8cba58e334afc1425e5e5cf8d3261"
+     "sha256": "854a8c1cb6b2f419e71cf2ea1d98dd30c9af2aae5addce548fd7198c3d4a56c2"
     },
     {
      "address": 32768,
@@ -142,7 +142,7 @@
      "path": "awok-dual-c5-mini/app.bin",
      "kind": "app",
      "size": 1423264,
-     "sha256": "8ec0a0397e0e3d6be5b5c40c914aa5a8129d9a70c278e5b79a79dec4a8499ea2"
+     "sha256": "69862c4435f1d3b2950b2bf807785d227a3366bcb0721d78e658d5d1a12abb3b"
     }
    ]
   },
@@ -169,7 +169,7 @@
      "path": "awok-dual-c5-mini-b/bootloader.bin",
      "kind": "bootloader",
      "size": 21904,
-     "sha256": "389f86f7f75f56e7634ee68d34e058f6d2e82fbaa4d8538ff49ac3fc261e0400"
+     "sha256": "2bfa938b39134887f1a8ee44fa905175ffb220339781a0e18c66474118dccf23"
     },
     {
      "address": 32768,
@@ -190,7 +190,7 @@
      "path": "awok-dual-c5-mini-b/app.bin",
      "kind": "app",
      "size": 1423264,
-     "sha256": "078817adca3bc65638e582fd3d7682a7d2ac7a2e11c35bd804ca9cdf4ad08ecd"
+     "sha256": "08460b5e12ff4a42eb74b6764e591b6e3a48a6ed23ce3c2b9f78b04d714503d6"
     }
    ]
   },
@@ -217,7 +217,7 @@
      "path": "jcmk-c5-wardriver/bootloader.bin",
      "kind": "bootloader",
      "size": 21904,
-     "sha256": "f0e454e388a0f3a9c6fc50fd2285a4df8b5da567dfb593a26d99d5d384201d5d"
+     "sha256": "bf6b4366ef46dbc87307f0c4d42bf322e188eccf04dacd16a1d129876010b4c0"
     },
     {
      "address": 32768,
@@ -238,7 +238,7 @@
      "path": "jcmk-c5-wardriver/app.bin",
      "kind": "app",
      "size": 1645696,
-     "sha256": "5388b0e33cbd0ef9ab00106d78aa65d09f0f9f363b1e17daf66060d64213da18"
+     "sha256": "d92587835c509e96d8a9a6061035ad5330742b719bd7aa30a218fe6ea1a29886"
     }
    ]
   },
@@ -265,7 +265,7 @@
      "path": "bffb-v2/bootloader.bin",
      "kind": "bootloader",
      "size": 21904,
-     "sha256": "2350740416c9bab14d1381f830074ceaee91344a3358124cab736ab75ddd5b46"
+     "sha256": "2c9a6df6be30f3af56ad56b4b5fd948faa2307e7662d5eb3e297ea34f2595291"
     },
     {
      "address": 32768,
@@ -286,7 +286,7 @@
      "path": "bffb-v2/app.bin",
      "kind": "app",
      "size": 1626384,
-     "sha256": "e4f313e6e2a266e89210a3f49d6d79f7ef57956c45ee36148a48600b0e2b5313"
+     "sha256": "0e2772ee334ba0fd514406967bbef54acfa38edc55b8c9bc6de3c7a9b3f79541"
     }
    ]
   },
@@ -313,7 +313,7 @@
      "path": "marauder-v8/bootloader.bin",
      "kind": "bootloader",
      "size": 21904,
-     "sha256": "b6eda61e8ade59c154a793624b760d222128457d7165b46e1df96abbeeb7197d"
+     "sha256": "c701f2d2d0fd0209d6f10b255091dffbd3fe46248aa22b3d27882cf509a6eead"
     },
     {
      "address": 32768,
@@ -334,7 +334,7 @@
      "path": "marauder-v8/app.bin",
      "kind": "app",
      "size": 1646064,
-     "sha256": "937eb4f2abe0c5f7f0cf91023efaec007c9e2372c9e57295fce2b9ccae1cdd72"
+     "sha256": "6c3b32e3ca6877729775beb3e2c0a8323a62664612734377059c0e55a8d1a6f9"
     }
    ]
   },
@@ -361,7 +361,7 @@
      "path": "marauder-mini-v3/bootloader.bin",
      "kind": "bootloader",
      "size": 21904,
-     "sha256": "3204775174506300a25a0014081e0462fdbb5d5d11b6b0fd9f4bf8acb2f7751e"
+     "sha256": "2689f7f1d0e308db3dbf2b58b5924f6cc8ede7ab67da28af27512848b1f8ca23"
     },
     {
      "address": 32768,
@@ -382,7 +382,7 @@
      "path": "marauder-mini-v3/app.bin",
      "kind": "app",
      "size": 1626672,
-     "sha256": "94cc8de050b53de5c4ffdd5615c3eaa726ef92129dccbe234a058aa5fc86a73b"
+     "sha256": "1b02688084b70f02c78356864539d56c5af5e60b5804a81ed208c0ca23b22ec3"
     }
    ]
   },
@@ -409,7 +409,7 @@
      "path": "nm-cyd-c5/bootloader.bin",
      "kind": "bootloader",
      "size": 21920,
-     "sha256": "2fbc0739e2ee562e9d392782d138fbb63b4a926e3da0cd42dfa7b48d7990da12"
+     "sha256": "17b5fa597f190f8132f3200bf3766b4e8f9021c87afeb5f1aa9bb25ccd236f36"
     },
     {
      "address": 32768,
@@ -430,7 +430,7 @@
      "path": "nm-cyd-c5/app.bin",
      "kind": "app",
      "size": 1639312,
-     "sha256": "b0a8fce40e86bb0a092d0a622d31436484fb75de35dfb4a037d1c0d282654578"
+     "sha256": "b257e24327584f1e79b3c2960d05a49ce47b588722906fd030f37f51f069a336"
     }
    ]
   },
@@ -457,7 +457,7 @@
      "path": "marauder-v6/bootloader.bin",
      "kind": "bootloader",
      "size": 26080,
-     "sha256": "3456a80d01ea5e0c2f7a492a74b3afed98f81cb77b399e67ffeb5619458b77a9"
+     "sha256": "dff7414a07ecb1a0cc1daf3be1d7c64a79f08c496c64ad9ce7c209f339de57d1"
     },
     {
      "address": 32768,
@@ -478,7 +478,7 @@
      "path": "marauder-v6/app.bin",
      "kind": "app",
      "size": 1107568,
-     "sha256": "a1efb6dd81a81c236f8c58edc2d2cb1b0f871f173a71c7752a165f55a8a2791b"
+     "sha256": "6e0d4b85c71b25f111bc236b798be34fedcb3291b832ebc614272d54f2d5ffa7"
     }
    ]
   },
@@ -505,7 +505,7 @@
      "path": "marauder-v4/bootloader.bin",
      "kind": "bootloader",
      "size": 26080,
-     "sha256": "980eb2a7cfc422bc6047035edb07584938038eaa4c8a1a2b716f41267e44f3da"
+     "sha256": "0c6864c5a60449063ae196a1cd75c602b0ae5cb5bdc27feeb9d3731294e9b9be"
     },
     {
      "address": 32768,
@@ -526,7 +526,7 @@
      "path": "marauder-v4/app.bin",
      "kind": "app",
      "size": 1107568,
-     "sha256": "9dddd361977ce451dd5d7cc608467da1cb9852062f6a689a37ff5901f871c170"
+     "sha256": "a48e56d095fbae9bcd664431fd9bb956328469e07c88fc649a86dd2a8188d48e"
     }
    ]
   },
@@ -553,7 +553,7 @@
      "path": "lilygo-t-dongle-c5/bootloader.bin",
      "kind": "bootloader",
      "size": 21920,
-     "sha256": "b54d850d250d2d09f9ff593bd0383a00311f63e5c59f5ec7f1b11d8e32c2b99d"
+     "sha256": "d06fc11595ed4477758ecd354ed6ca7b44b95b4123add2cefd976f6f1f449d44"
     },
     {
      "address": 32768,
@@ -574,7 +574,7 @@
      "path": "lilygo-t-dongle-c5/app.bin",
      "kind": "app",
      "size": 1620768,
-     "sha256": "83fef652fb9e8af7cbd511edf72ca95e5302598af74f7be59134ac9cb6c8f71e"
+     "sha256": "9d687c056fde2d70196f6a62e47729e21a2e698bfb76d917b08f9dd99588b94c"
     }
    ]
   },
@@ -601,7 +601,7 @@
      "path": "lilygo-t-dongle-s3/bootloader.bin",
      "kind": "bootloader",
      "size": 20576,
-     "sha256": "01fdc55476a311b2b91e88f7b9f7719eb3316d83bda0801ed141efcace56ab5e"
+     "sha256": "cbae2bf19ec34a9c19fb00318a55eb780a8a39bf55a144ffae4b62cc1c9af39a"
     },
     {
      "address": 32768,
@@ -622,7 +622,7 @@
      "path": "lilygo-t-dongle-s3/app.bin",
      "kind": "app",
      "size": 1272480,
-     "sha256": "bac21d3e1b65b3d8fff5ba2feb27efab0d05cb41d8d182b9e1b9e216fde78a25"
+     "sha256": "b08cca0872857b6b00f062a52df04303dd5bd2da75f16d1d039c35fb026a6996"
     }
    ]
   },
@@ -649,7 +649,7 @@
      "path": "biscuit-crumb/bootloader.bin",
      "kind": "bootloader",
      "size": 21920,
-     "sha256": "6c2a9c0e62c6832c0b84c5f51b9d6992b42021ed85a342972dd4d2729642c6bd"
+     "sha256": "4e610acb276daf41e95625cdb3f287139ecc5d32a550931070010c0dddf74762"
     },
     {
      "address": 32768,
@@ -670,7 +670,7 @@
      "path": "biscuit-crumb/app.bin",
      "kind": "app",
      "size": 1435952,
-     "sha256": "e6996bb606c3d44bc1eb862689d253e482bee48596beab71105147ba114dcba3"
+     "sha256": "e641b648862823b317bf815413d45ca160bdb7c11052249c41266ce671319b74"
     }
    ]
   },
@@ -697,7 +697,7 @@
      "path": "waveshare-c5-touch-35/bootloader.bin",
      "kind": "bootloader",
      "size": 21920,
-     "sha256": "e75fe07aaf96f8fb956ce21b411af4fcc4a6ddefc8b8b81984e8cc4cf61af32d"
+     "sha256": "0bb84c7f0b279264951524b5051d3ea9520a2792c6a46c3da81e9ad6245235f2"
     },
     {
      "address": 32768,
@@ -718,7 +718,7 @@
      "path": "waveshare-c5-touch-35/app.bin",
      "kind": "app",
      "size": 1627440,
-     "sha256": "1f7e927862f77c2b72ab65ad6e66435a8be52f32d7f5242f03290000ad3f5ee1"
+     "sha256": "25cd5d479aa4b12f085e1dde4a21ac5ab4819d9d2bbd0289e5c4120d602c8b83"
     }
    ]
   },
@@ -745,7 +745,7 @@
      "path": "lilygo-t-deck-plus/bootloader.bin",
      "kind": "bootloader",
      "size": 20576,
-     "sha256": "52c6d5b34fd2ddb0f8e76a9f18235a5d7dba8bd4d74194a69e8eddd2fc8f4ebe"
+     "sha256": "f5f2574070cc7892c06c85fb067a4eced047ad5430a6bb089d05e445ec40e96e"
     },
     {
      "address": 32768,
@@ -766,7 +766,7 @@
      "path": "lilygo-t-deck-plus/app.bin",
      "kind": "app",
      "size": 1347648,
-     "sha256": "32d6837f359f3c0552aba57eb7239d9bc0d0cb35c61d3de872516110b7455047"
+     "sha256": "b959df4358b994c2e0d93517f66adec175417f013d00d6f48e3eec4cb4d98950"
     }
    ]
   },
@@ -793,7 +793,7 @@
      "path": "waveshare-amoled-175c/bootloader.bin",
      "kind": "bootloader",
      "size": 20576,
-     "sha256": "44dfd80d2890dc85c007ad9b4640be8cfa1fb5391200ac86e48cce7c1b39c93f"
+     "sha256": "9fb4d9bdefb1d1d7a0d939a3dbc7538208939910405391006011cd962941fb72"
     },
     {
      "address": 32768,
@@ -814,7 +814,7 @@
      "path": "waveshare-amoled-175c/app.bin",
      "kind": "app",
      "size": 1153552,
-     "sha256": "558f3c80d38da84f353ebc77fa2f2d4ae8a7f82e2535e56cebe510ad0769c14b"
+     "sha256": "6886ec026ace163f0fbd37a1ba7886e17ac3ce51327dd726656aa7af26742894"
     }
    ]
   },
@@ -841,7 +841,7 @@
      "path": "seeed-wio-tracker-l2/bootloader.bin",
      "kind": "bootloader",
      "size": 20576,
-     "sha256": "dd80df2bac2e6d3d85993cac8c1ca6e7f840f29a47d1d2ae1cb52dc87b659c1a"
+     "sha256": "39d91b814ec586c19c87f1fe517fb13935550a7ea8bf2916b0a48568ac6347b4"
     },
     {
      "address": 32768,
@@ -862,7 +862,7 @@
      "path": "seeed-wio-tracker-l2/app.bin",
      "kind": "app",
      "size": 1348656,
-     "sha256": "61798169a0ea44e92112cffd6032987db310ce4ac29803de5256f8296b05781d"
+     "sha256": "d3bbb2bfeb5b13f714901443833b877e3fea55b2b5ae384a3314005d82d31bbd"
     }
    ]
   },
@@ -889,7 +889,7 @@
      "path": "xiao-c5-node/bootloader.bin",
      "kind": "bootloader",
      "size": 21920,
-     "sha256": "f17dc2e7c36bed8f5d90439b05e9b168fdfa32b4d0c875d2cad562da7bbcd6c7"
+     "sha256": "7e736661a828410c61777b43c6795b81306bde6ce8eb06726af4fcaa6c226d47"
     },
     {
      "address": 32768,
@@ -910,7 +910,7 @@
      "path": "xiao-c5-node/app.bin",
      "kind": "app",
      "size": 1393728,
-     "sha256": "16a239c82d90337842b96cf90f7dc0aa3cb149703b039283ad48c52b37aa0639"
+     "sha256": "f549c2fc778a2a867e3a5943cfb1cf143ac95860902bba5517c40730eb3df784"
     }
    ]
   },
@@ -937,7 +937,7 @@
      "path": "esp32c5-devkit/bootloader.bin",
      "kind": "bootloader",
      "size": 21920,
-     "sha256": "fb435e575e9b3f46250d6d00baeb9c02ec582d12c15ee2d1ffb15325e6adcefa"
+     "sha256": "e9d4b4a41c24c9fc0a534d83d03cdc450e795ff54fb8b0089f542a2db6ffa7ae"
     },
     {
      "address": 32768,
@@ -958,7 +958,7 @@
      "path": "esp32c5-devkit/app.bin",
      "kind": "app",
      "size": 1393728,
-     "sha256": "22ccae719ec30717d4e2c5deada8a7495ad48f8dc3628c2a8416e77a7319ef9e"
+     "sha256": "f2471ae3f164c55f85567e36de4ebe11cbc7d173ead291be7de87507092db77b"
     }
    ]
   },
@@ -985,7 +985,7 @@
      "path": "esp32-generic/bootloader.bin",
      "kind": "bootloader",
      "size": 26080,
-     "sha256": "29990d3d1daacdffc0e532ef8e0e8c0deddba6a3688a5d94979d07161acc7ac3"
+     "sha256": "ef29c553a6df99196c63b479a3c06a893ef67b0f1a06dab30daef1a05dea242b"
     },
     {
      "address": 32768,
@@ -1006,7 +1006,7 @@
      "path": "esp32-generic/app.bin",
      "kind": "app",
      "size": 1100352,
-     "sha256": "1029e133d0634f92f97eba330f5f06ab7cb9643376495095cc3ce279d3640371"
+     "sha256": "addcb8fd89444b74e449f5937ed19f58d4189797bdf30913ab33ab74340890d6"
     }
    ]
   },
@@ -1033,7 +1033,7 @@
      "path": "heltec-wifi-lora32-v4/bootloader.bin",
      "kind": "bootloader",
      "size": 20576,
-     "sha256": "9ed3024c9f75941458c7b229e1cf1664f516b118a7ccb4ae188b0980c81158e1"
+     "sha256": "31c539e31db25d3887278fa0d1ac3cb5e840cee5f92e92a2448c20cb48881125"
     },
     {
      "address": 32768,
@@ -1054,7 +1054,7 @@
      "path": "heltec-wifi-lora32-v4/app.bin",
      "kind": "app",
      "size": 1169728,
-     "sha256": "44db7d3900737d15ade449deae68f5fb4480123c2868e278b543d1c7185dbb9a"
+     "sha256": "caec0e8d6fb5889033156d65e1041c4ce8db76e36bc8972fb0535adc106bac43"
     }
    ]
   },
