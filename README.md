@@ -45,7 +45,7 @@
 
 ### **→ [Open the flasher](https://baph0mau5.github.io/sigil-flasher/)**
 
-<sub>Chrome, Edge, Brave or Opera on a computer · firmware `fw-v1.1`</sub>
+<sub>Chrome, Edge, Brave or Opera on a computer · firmware `fw-v1.2`</sub>
 
 </div>
 

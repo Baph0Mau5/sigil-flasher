@@ -1,6 +1,6 @@
 {
- "version": "1.1",
- "built": "2026-11-24T22:32:03+00:00",
+ "version": "1.2",
+ "built": "2026-12-25T09:10:07+00:00",
  "boards": [
   {
    "id": "awok-dual-c5-touch",
@@ -17,29 +17,36 @@
    "flash": {
     "mode": "dio",
     "freq": "80m",
-    "size": "4MB"
+    "size": "8MB"
    },
    "files": [
     {
      "address": 8192,
      "path": "awok-dual-c5-touch/bootloader.bin",
      "kind": "bootloader",
-     "size": 21776,
-     "sha256": "ba68472c3d85e40b25206776d5e3fe779f9615ec1502a5d2a685bf5660bfe9ee"
+     "size": 21904,
+     "sha256": "5ac567752c3136d9a27af19aa59108d1d51d22cac6cdb679ba4d71540e16adf8"
     },
     {
      "address": 32768,
      "path": "awok-dual-c5-touch/partition-table.bin",
      "kind": "partition",
      "size": 3072,
-     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+     "sha256": "fa1c5c28f3f75cdf9987da763ffe7a07a377031ef229a882a44511be127be1f4"
     },
     {
      "address": 65536,
+     "path": "awok-dual-c5-touch/ota_data_initial.bin",
+     "kind": "otadata",
+     "size": 8192,
+     "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+     "address": 131072,
      "path": "awok-dual-c5-touch/app.bin",
      "kind": "app",
-     "size": 1610624,
-     "sha256": "2c6601d0494abfddce400420b1769b4e3feae37f3f37273aaaaaf6f2d0251401"
+     "size": 1627856,
+     "sha256": "6d68eef77e768c543b52e602c08f75925d1a89fd4194da2372a0a7f15a536df0"
     }
    ]
   },
@@ -58,29 +65,36 @@
    "flash": {
     "mode": "dio",
     "freq": "80m",
-    "size": "4MB"
+    "size": "8MB"
    },
    "files": [
     {
      "address": 8192,
      "path": "awok-dual-c5-touch-f0/bootloader.bin",
      "kind": "bootloader",
-     "size": 21776,
-     "sha256": "18508bf82724dda89766bb75c03ae96c2a2ddbacf4dac89f7d253d882522c44a"
+     "size": 21904,
+     "sha256": "3e27ffb579071991e30650027663a9817f5f458fa3fcda6d5da14406222cff9f"
     },
     {
      "address": 32768,
      "path": "awok-dual-c5-touch-f0/partition-table.bin",
      "kind": "partition",
      "size": 3072,
-     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+     "sha256": "fa1c5c28f3f75cdf9987da763ffe7a07a377031ef229a882a44511be127be1f4"
     },
     {
      "address": 65536,
+     "path": "awok-dual-c5-touch-f0/ota_data_initial.bin",
+     "kind": "otadata",
+     "size": 8192,
+     "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+     "address": 131072,
      "path": "awok-dual-c5-touch-f0/app.bin",
      "kind": "app",
-     "size": 1277088,
-     "sha256": "c501c94b42a237e05d0d1ed8772dbc66dcfd876dea3785f909a588da7586dd95"
+     "size": 1423264,
+     "sha256": "1cf0a35aa23df6a6bfd9e92f7bbcd681017d1954c29361cfeb4d5ed423f583ed"
     }
    ]
   },
@@ -106,22 +120,29 @@
      "address": 8192,
      "path": "awok-dual-c5-mini/bootloader.bin",
      "kind": "bootloader",
-     "size": 21776,
-     "sha256": "a182f1c88f8f55ddd8de363b3a27485a0112cda7c8368776bff61532e12ea9d9"
+     "size": 21904,
+     "sha256": "71bc110746ab4777baaa2781013ed122add8cba58e334afc1425e5e5cf8d3261"
     },
     {
      "address": 32768,
      "path": "awok-dual-c5-mini/partition-table.bin",
      "kind": "partition",
      "size": 3072,
-     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+     "sha256": "1f632ac4a2b1dfb07eb10d1dca61cc63b73e6566a6a07cfadecbaa4fa4d6d9c8"
     },
     {
      "address": 65536,
+     "path": "awok-dual-c5-mini/ota_data_initial.bin",
+     "kind": "otadata",
+     "size": 8192,
+     "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+     "address": 131072,
      "path": "awok-dual-c5-mini/app.bin",
      "kind": "app",
-     "size": 1277088,
-     "sha256": "e40be6809ded30755ee7ea29481e3a5ebf4378203a953ff5a0caf55be64118ee"
+     "size": 1423264,
+     "sha256": "8ec0a0397e0e3d6be5b5c40c914aa5a8129d9a70c278e5b79a79dec4a8499ea2"
     }
    ]
   },
@@ -147,22 +168,29 @@
      "address": 8192,
      "path": "awok-dual-c5-mini-b/bootloader.bin",
      "kind": "bootloader",
-     "size": 21776,
-     "sha256": "8a9a63b63eb23d664decf8d98a35447646abe1c7f1c0b850431984e2de419134"
+     "size": 21904,
+     "sha256": "389f86f7f75f56e7634ee68d34e058f6d2e82fbaa4d8538ff49ac3fc261e0400"
     },
     {
      "address": 32768,
      "path": "awok-dual-c5-mini-b/partition-table.bin",
      "kind": "partition",
      "size": 3072,
-     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+     "sha256": "1f632ac4a2b1dfb07eb10d1dca61cc63b73e6566a6a07cfadecbaa4fa4d6d9c8"
     },
     {
      "address": 65536,
+     "path": "awok-dual-c5-mini-b/ota_data_initial.bin",
+     "kind": "otadata",
+     "size": 8192,
+     "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+     "address": 131072,
      "path": "awok-dual-c5-mini-b/app.bin",
      "kind": "app",
-     "size": 1277088,
-     "sha256": "721121ecc0a81d35bd624b94b935a612e602260a361b1e87c14bbfe857b6414a"
+     "size": 1423264,
+     "sha256": "078817adca3bc65638e582fd3d7682a7d2ac7a2e11c35bd804ca9cdf4ad08ecd"
     }
    ]
   },
@@ -181,29 +209,36 @@
    "flash": {
     "mode": "dio",
     "freq": "80m",
-    "size": "4MB"
+    "size": "8MB"
    },
    "files": [
     {
      "address": 8192,
      "path": "jcmk-c5-wardriver/bootloader.bin",
      "kind": "bootloader",
-     "size": 21776,
-     "sha256": "a8c9257b81016032173f05d0428b2a5b5a4174decb74742d1bd1437ddabe5aba"
+     "size": 21904,
+     "sha256": "f0e454e388a0f3a9c6fc50fd2285a4df8b5da567dfb593a26d99d5d384201d5d"
     },
     {
      "address": 32768,
      "path": "jcmk-c5-wardriver/partition-table.bin",
      "kind": "partition",
      "size": 3072,
-     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+     "sha256": "fa1c5c28f3f75cdf9987da763ffe7a07a377031ef229a882a44511be127be1f4"
     },
     {
      "address": 65536,
+     "path": "jcmk-c5-wardriver/ota_data_initial.bin",
+     "kind": "otadata",
+     "size": 8192,
+     "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+     "address": 131072,
      "path": "jcmk-c5-wardriver/app.bin",
      "kind": "app",
-     "size": 1628464,
-     "sha256": "351b8adaf57497dd7ed8221672556ac7fe33b5ffba8bca04671a119a9871ca4a"
+     "size": 1645696,
+     "sha256": "5388b0e33cbd0ef9ab00106d78aa65d09f0f9f363b1e17daf66060d64213da18"
     }
    ]
   },
@@ -222,29 +257,36 @@
    "flash": {
     "mode": "dio",
     "freq": "80m",
-    "size": "4MB"
+    "size": "8MB"
    },
    "files": [
     {
      "address": 8192,
      "path": "bffb-v2/bootloader.bin",
      "kind": "bootloader",
-     "size": 21776,
-     "sha256": "dc291ace584a62404a5dcf891baece0d99252841c7a5bced2b020a5108b1b835"
+     "size": 21904,
+     "sha256": "2350740416c9bab14d1381f830074ceaee91344a3358124cab736ab75ddd5b46"
     },
     {
      "address": 32768,
      "path": "bffb-v2/partition-table.bin",
      "kind": "partition",
      "size": 3072,
-     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+     "sha256": "fa1c5c28f3f75cdf9987da763ffe7a07a377031ef229a882a44511be127be1f4"
     },
     {
      "address": 65536,
+     "path": "bffb-v2/ota_data_initial.bin",
+     "kind": "otadata",
+     "size": 8192,
+     "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+     "address": 131072,
      "path": "bffb-v2/app.bin",
      "kind": "app",
-     "size": 1609312,
-     "sha256": "d2f35bdb8cf242a593d780fb0158c4d24215bf1a94f6776615785d0c727dee3c"
+     "size": 1626384,
+     "sha256": "e4f313e6e2a266e89210a3f49d6d79f7ef57956c45ee36148a48600b0e2b5313"
     }
    ]
   },
@@ -263,29 +305,36 @@
    "flash": {
     "mode": "dio",
     "freq": "80m",
-    "size": "4MB"
+    "size": "8MB"
    },
    "files": [
     {
      "address": 8192,
      "path": "marauder-v8/bootloader.bin",
      "kind": "bootloader",
-     "size": 21776,
-     "sha256": "b6fc71dfcd732b4a98ffcc2e045f2da670d53639f85fb4beba4602f4a884f83c"
+     "size": 21904,
+     "sha256": "b6eda61e8ade59c154a793624b760d222128457d7165b46e1df96abbeeb7197d"
     },
     {
      "address": 32768,
      "path": "marauder-v8/partition-table.bin",
      "kind": "partition",
      "size": 3072,
-     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+     "sha256": "fa1c5c28f3f75cdf9987da763ffe7a07a377031ef229a882a44511be127be1f4"
     },
     {
      "address": 65536,
+     "path": "marauder-v8/ota_data_initial.bin",
+     "kind": "otadata",
+     "size": 8192,
+     "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+     "address": 131072,
      "path": "marauder-v8/app.bin",
      "kind": "app",
-     "size": 1628816,
-     "sha256": "fec61f17bc7a8d7ea503281b08ca3ecdf6fdcdec4cbafa0225ec1d22c94a118d"
+     "size": 1646064,
+     "sha256": "937eb4f2abe0c5f7f0cf91023efaec007c9e2372c9e57295fce2b9ccae1cdd72"
     }
    ]
   },
@@ -304,29 +353,84 @@
    "flash": {
     "mode": "dio",
     "freq": "80m",
-    "size": "4MB"
+    "size": "8MB"
    },
    "files": [
     {
      "address": 8192,
      "path": "marauder-mini-v3/bootloader.bin",
      "kind": "bootloader",
-     "size": 21776,
-     "sha256": "c44cc0a05ad22250758eff16d1b9a9b2c6b5eeb4cd37901f1165b8ef362b9aa3"
+     "size": 21904,
+     "sha256": "3204775174506300a25a0014081e0462fdbb5d5d11b6b0fd9f4bf8acb2f7751e"
     },
     {
      "address": 32768,
      "path": "marauder-mini-v3/partition-table.bin",
      "kind": "partition",
      "size": 3072,
-     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+     "sha256": "fa1c5c28f3f75cdf9987da763ffe7a07a377031ef229a882a44511be127be1f4"
     },
     {
      "address": 65536,
+     "path": "marauder-mini-v3/ota_data_initial.bin",
+     "kind": "otadata",
+     "size": 8192,
+     "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+     "address": 131072,
      "path": "marauder-mini-v3/app.bin",
      "kind": "app",
-     "size": 1609456,
-     "sha256": "97af84043dcc896e74334bd080986bad97c5ccccfbb3cb3f5499448758ac08c1"
+     "size": 1626672,
+     "sha256": "94cc8de050b53de5c4ffdd5615c3eaa726ef92129dccbe234a058aa5fc86a73b"
+    }
+   ]
+  },
+  {
+   "id": "nm-cyd-c5",
+   "name": "RockBase NM-CYD-C5 (\"NerdMiner\" Cheap Yellow Display, ESP32-C5HR8 with 8 MB PSRAM, 16 MB flash; native USB-C plus a CH340 USB-UART port). 2.8\" ST7789 240x320 on SPI 6/7/2 (CS 23, DC 24, reset on the chip's EN, backlight 25 active-high, no inversion), XPT2046 resistive touch CS 1 (no IRQ), SD CS 10 on the same bus, GPS on the P5 LP-UART port (ESP RX 4 / TX 5, made for an ATGM336H at 9600), WS2812 on GPIO 27, BOOT button GPIO 28. Pins from RockBase-lab/NM-CYD-C5 (pinouts/nm-cyd-c5.h, connections.md, User_Setup-NM-CYD-C5.h). Screen orientation and colours confirmed on the board 2026-11-28; GPS fix and touch confirmed; SD not yet tested",
+   "chip": "esp32c5",
+   "console": "usbjtag",
+   "untested": false,
+   "screen": true,
+   "sd": true,
+   "gps": true,
+   "band": "dual",
+   "role": "off",
+   "notes": "RockBase NM-CYD-C5 (\"NerdMiner\" Cheap Yellow Display, ESP32-C5HR8 with 8 MB PSRAM, 16 MB flash; native USB-C plus a CH340 USB-UART port). 2.8\" ST7789 240x320 on SPI 6/7/2 (CS 23, DC 24, reset on the chip's EN, backlight 25 active-high, no inversion), XPT2046 resistive touch CS 1 (no IRQ), SD CS 10 on the same bus, GPS on the P5 LP-UART port (ESP RX 4 / TX 5, made for an ATGM336H at 9600), WS2812 on GPIO 27, BOOT button GPIO 28. Pins from RockBase-lab/NM-CYD-C5 (pinouts/nm-cyd-c5.h, connections.md, User_Setup-NM-CYD-C5.h). Screen orientation and colours confirmed on the board 2026-11-28; GPS fix and touch confirmed; SD not yet tested",
+   "flash": {
+    "mode": "dio",
+    "freq": "80m",
+    "size": "8MB"
+   },
+   "files": [
+    {
+     "address": 8192,
+     "path": "nm-cyd-c5/bootloader.bin",
+     "kind": "bootloader",
+     "size": 21920,
+     "sha256": "2fbc0739e2ee562e9d392782d138fbb63b4a926e3da0cd42dfa7b48d7990da12"
+    },
+    {
+     "address": 32768,
+     "path": "nm-cyd-c5/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "fa1c5c28f3f75cdf9987da763ffe7a07a377031ef229a882a44511be127be1f4"
+    },
+    {
+     "address": 65536,
+     "path": "nm-cyd-c5/ota_data_initial.bin",
+     "kind": "otadata",
+     "size": 8192,
+     "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+     "address": 131072,
+     "path": "nm-cyd-c5/app.bin",
+     "kind": "app",
+     "size": 1639312,
+     "sha256": "b0a8fce40e86bb0a092d0a622d31436484fb75de35dfb4a037d1c0d282654578"
     }
    ]
   },
@@ -352,22 +456,29 @@
      "address": 4096,
      "path": "marauder-v6/bootloader.bin",
      "kind": "bootloader",
-     "size": 26000,
-     "sha256": "8800e020cccbf53da6475d257dc74d84a3bccad5441153c9a388638ae1cb911c"
+     "size": 26080,
+     "sha256": "3456a80d01ea5e0c2f7a492a74b3afed98f81cb77b399e67ffeb5619458b77a9"
     },
     {
      "address": 32768,
      "path": "marauder-v6/partition-table.bin",
      "kind": "partition",
      "size": 3072,
-     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+     "sha256": "1f632ac4a2b1dfb07eb10d1dca61cc63b73e6566a6a07cfadecbaa4fa4d6d9c8"
     },
     {
      "address": 65536,
+     "path": "marauder-v6/ota_data_initial.bin",
+     "kind": "otadata",
+     "size": 8192,
+     "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+     "address": 131072,
      "path": "marauder-v6/app.bin",
      "kind": "app",
-     "size": 980208,
-     "sha256": "b6a3c6517e16ef92c16ca68ef713819accddca9dd19ddb705d0ed4db3f503d49"
+     "size": 1107568,
+     "sha256": "a1efb6dd81a81c236f8c58edc2d2cb1b0f871f173a71c7752a165f55a8a2791b"
     }
    ]
   },
@@ -393,22 +504,29 @@
      "address": 4096,
      "path": "marauder-v4/bootloader.bin",
      "kind": "bootloader",
-     "size": 26000,
-     "sha256": "e102e856144188b651bd4c2d93f2dad25838ea05ebe375ce62df80f1dd6d28fb"
+     "size": 26080,
+     "sha256": "980eb2a7cfc422bc6047035edb07584938038eaa4c8a1a2b716f41267e44f3da"
     },
     {
      "address": 32768,
      "path": "marauder-v4/partition-table.bin",
      "kind": "partition",
      "size": 3072,
-     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+     "sha256": "1f632ac4a2b1dfb07eb10d1dca61cc63b73e6566a6a07cfadecbaa4fa4d6d9c8"
     },
     {
      "address": 65536,
+     "path": "marauder-v4/ota_data_initial.bin",
+     "kind": "otadata",
+     "size": 8192,
+     "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+     "address": 131072,
      "path": "marauder-v4/app.bin",
      "kind": "app",
-     "size": 980208,
-     "sha256": "b9523306b46f47f54024ae3a9acf474aca0513043846ab8d2bf4faedf65e6bb8"
+     "size": 1107568,
+     "sha256": "9dddd361977ce451dd5d7cc608467da1cb9852062f6a689a37ff5901f871c170"
     }
    ]
   },
@@ -427,29 +545,84 @@
    "flash": {
     "mode": "dio",
     "freq": "80m",
-    "size": "4MB"
+    "size": "8MB"
    },
    "files": [
     {
      "address": 8192,
      "path": "lilygo-t-dongle-c5/bootloader.bin",
      "kind": "bootloader",
-     "size": 21776,
-     "sha256": "7d1e9fede58c8bf164d3b96f6ea1cd2609347ae9ffcda1803acbd4185f8c2661"
+     "size": 21920,
+     "sha256": "b54d850d250d2d09f9ff593bd0383a00311f63e5c59f5ec7f1b11d8e32c2b99d"
     },
     {
      "address": 32768,
      "path": "lilygo-t-dongle-c5/partition-table.bin",
      "kind": "partition",
      "size": 3072,
-     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+     "sha256": "fa1c5c28f3f75cdf9987da763ffe7a07a377031ef229a882a44511be127be1f4"
     },
     {
      "address": 65536,
+     "path": "lilygo-t-dongle-c5/ota_data_initial.bin",
+     "kind": "otadata",
+     "size": 8192,
+     "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+     "address": 131072,
      "path": "lilygo-t-dongle-c5/app.bin",
      "kind": "app",
-     "size": 1603584,
-     "sha256": "3197b97dfde3c679a30770164fe997442ac6229c05ec84de25d57a33399d879c"
+     "size": 1620768,
+     "sha256": "83fef652fb9e8af7cbd511edf72ca95e5302598af74f7be59134ac9cb6c8f71e"
+    }
+   ]
+  },
+  {
+   "id": "lilygo-t-dongle-s3",
+   "name": "LilyGo T-Dongle-S3 (ESP32-S3, 16 MB flash, no PSRAM; native USB)",
+   "chip": "esp32s3",
+   "console": "usbjtag",
+   "untested": false,
+   "screen": true,
+   "sd": false,
+   "gps": false,
+   "band": "2g4",
+   "role": "off",
+   "notes": "LilyGo T-Dongle-S3 (ESP32-S3, 16 MB flash, no PSRAM; native USB): 0.96\" ST7735 80x160 on SPI 5/3 (CS 4, DC 2, RST 1, backlight 38 active-low), TF card on SDMMC (CLK 12, CMD 16, D0 14, used 1-bit), one button (BOOT 0), no GPS. APA102 LED (DI 40 / CI 39) not driven. Pins from LilyGO T-Dongle-S3 examples (lcd, sd_card). Untested on a real dongle as a node",
+   "flash": {
+    "mode": "dio",
+    "freq": "80m",
+    "size": "8MB"
+   },
+   "files": [
+    {
+     "address": 0,
+     "path": "lilygo-t-dongle-s3/bootloader.bin",
+     "kind": "bootloader",
+     "size": 20576,
+     "sha256": "01fdc55476a311b2b91e88f7b9f7719eb3316d83bda0801ed141efcace56ab5e"
+    },
+    {
+     "address": 32768,
+     "path": "lilygo-t-dongle-s3/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "fa1c5c28f3f75cdf9987da763ffe7a07a377031ef229a882a44511be127be1f4"
+    },
+    {
+     "address": 65536,
+     "path": "lilygo-t-dongle-s3/ota_data_initial.bin",
+     "kind": "otadata",
+     "size": 8192,
+     "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+     "address": 131072,
+     "path": "lilygo-t-dongle-s3/app.bin",
+     "kind": "app",
+     "size": 1272480,
+     "sha256": "bac21d3e1b65b3d8fff5ba2feb27efab0d05cb41d8d182b9e1b9e216fde78a25"
     }
    ]
   },
@@ -468,29 +641,36 @@
    "flash": {
     "mode": "dio",
     "freq": "80m",
-    "size": "4MB"
+    "size": "8MB"
    },
    "files": [
     {
      "address": 8192,
      "path": "biscuit-crumb/bootloader.bin",
      "kind": "bootloader",
-     "size": 21776,
-     "sha256": "2bf796a204d9f399a5e76e165c8b50c15053ccbe67817edd5997558eeffacb0c"
+     "size": 21920,
+     "sha256": "6c2a9c0e62c6832c0b84c5f51b9d6992b42021ed85a342972dd4d2729642c6bd"
     },
     {
      "address": 32768,
      "path": "biscuit-crumb/partition-table.bin",
      "kind": "partition",
      "size": 3072,
-     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+     "sha256": "fa1c5c28f3f75cdf9987da763ffe7a07a377031ef229a882a44511be127be1f4"
     },
     {
      "address": 65536,
+     "path": "biscuit-crumb/ota_data_initial.bin",
+     "kind": "otadata",
+     "size": 8192,
+     "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+     "address": 131072,
      "path": "biscuit-crumb/app.bin",
      "kind": "app",
-     "size": 1289728,
-     "sha256": "f120611de4d3d6e2aa0b6b63ff5d8ae9c9ce109d6b2599de5ad511ee8aaac8cd"
+     "size": 1435952,
+     "sha256": "e6996bb606c3d44bc1eb862689d253e482bee48596beab71105147ba114dcba3"
     }
    ]
   },
@@ -505,33 +685,40 @@
    "gps": false,
    "band": "dual",
    "role": "off",
-   "notes": "Waveshare ESP32-C5-Touch-LCD-3.5 (32 MB, PSRAM): ST7796 + FT6336 touch; LC76G GPS (I2C) not yet supported",
+   "notes": "Waveshare ESP32-C5-Touch-LCD-3.5 (32 MB, PSRAM): ST7796 + FT6336 touch, AXP2101 battery gauge; GPS is an LC76G wired to the header's SDA/SCL (optional, found while running)",
    "flash": {
     "mode": "dio",
     "freq": "80m",
-    "size": "4MB"
+    "size": "8MB"
    },
    "files": [
     {
      "address": 8192,
      "path": "waveshare-c5-touch-35/bootloader.bin",
      "kind": "bootloader",
-     "size": 21776,
-     "sha256": "2886b878f601aacf68c42608b0477311a7342f18137889702097edd6c2811d46"
+     "size": 21920,
+     "sha256": "e75fe07aaf96f8fb956ce21b411af4fcc4a6ddefc8b8b81984e8cc4cf61af32d"
     },
     {
      "address": 32768,
      "path": "waveshare-c5-touch-35/partition-table.bin",
      "kind": "partition",
      "size": 3072,
-     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+     "sha256": "fa1c5c28f3f75cdf9987da763ffe7a07a377031ef229a882a44511be127be1f4"
     },
     {
      "address": 65536,
+     "path": "waveshare-c5-touch-35/ota_data_initial.bin",
+     "kind": "otadata",
+     "size": 8192,
+     "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+     "address": 131072,
      "path": "waveshare-c5-touch-35/app.bin",
      "kind": "app",
-     "size": 1603856,
-     "sha256": "1239405f018b9a84b59d63a1049c7d9e5e45bba288e65712508830b3a1f93897"
+     "size": 1627440,
+     "sha256": "1f7e927862f77c2b72ab65ad6e66435a8be52f32d7f5242f03290000ad3f5ee1"
     }
    ]
   },
@@ -550,29 +737,36 @@
    "flash": {
     "mode": "dio",
     "freq": "80m",
-    "size": "4MB"
+    "size": "8MB"
    },
    "files": [
     {
      "address": 0,
      "path": "lilygo-t-deck-plus/bootloader.bin",
      "kind": "bootloader",
-     "size": 20480,
-     "sha256": "76c45b8980468b3a586ab86dadcf97e81cc27c386c419a75f749c9224a06e78b"
+     "size": 20576,
+     "sha256": "52c6d5b34fd2ddb0f8e76a9f18235a5d7dba8bd4d74194a69e8eddd2fc8f4ebe"
     },
     {
      "address": 32768,
      "path": "lilygo-t-deck-plus/partition-table.bin",
      "kind": "partition",
      "size": 3072,
-     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+     "sha256": "fa1c5c28f3f75cdf9987da763ffe7a07a377031ef229a882a44511be127be1f4"
     },
     {
      "address": 65536,
+     "path": "lilygo-t-deck-plus/ota_data_initial.bin",
+     "kind": "otadata",
+     "size": 8192,
+     "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+     "address": 131072,
      "path": "lilygo-t-deck-plus/app.bin",
      "kind": "app",
-     "size": 1329104,
-     "sha256": "121234cee79feacab3e69cf5059f56f7425f4733e0554231149bc04c8d7be1a3"
+     "size": 1347648,
+     "sha256": "32d6837f359f3c0552aba57eb7239d9bc0d0cb35c61d3de872516110b7455047"
     }
    ]
   },
@@ -591,29 +785,84 @@
    "flash": {
     "mode": "dio",
     "freq": "80m",
-    "size": "4MB"
+    "size": "8MB"
    },
    "files": [
     {
      "address": 0,
      "path": "waveshare-amoled-175c/bootloader.bin",
      "kind": "bootloader",
-     "size": 20480,
-     "sha256": "d1800d4cc5cff653b97928a9084e320e85b046d2dc11e40cdb66db6e9fefd7af"
+     "size": 20576,
+     "sha256": "44dfd80d2890dc85c007ad9b4640be8cfa1fb5391200ac86e48cce7c1b39c93f"
     },
     {
      "address": 32768,
      "path": "waveshare-amoled-175c/partition-table.bin",
      "kind": "partition",
      "size": 3072,
-     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+     "sha256": "fa1c5c28f3f75cdf9987da763ffe7a07a377031ef229a882a44511be127be1f4"
     },
     {
      "address": 65536,
+     "path": "waveshare-amoled-175c/ota_data_initial.bin",
+     "kind": "otadata",
+     "size": 8192,
+     "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+     "address": 131072,
      "path": "waveshare-amoled-175c/app.bin",
      "kind": "app",
-     "size": 1022560,
-     "sha256": "7f21d71cc63c62424d03ba22a3215fedeb33e8b7bb067e02105d0872a7b57b50"
+     "size": 1153552,
+     "sha256": "558f3c80d38da84f353ebc77fa2f2d4ae8a7f82e2535e56cebe510ad0769c14b"
+    }
+   ]
+  },
+  {
+   "id": "seeed-wio-tracker-l2",
+   "name": "Seeed Wio Tracker L2 / L2 Pro (Wio-S3 module",
+   "chip": "esp32s3",
+   "console": "usbjtag",
+   "untested": false,
+   "screen": true,
+   "sd": false,
+   "gps": true,
+   "band": "2g4",
+   "role": "off",
+   "notes": "Seeed Wio Tracker L2 / L2 Pro (Wio-S3 module: ESP32-S3, 16 MB flash, 8 MB octal PSRAM; native USB). STAGE 3, untested on a real board: wardriving, screen, LoRa and battery. PCA9555 at 0x21 on I2C 47/48 switches the rails: high = LCD CS line (P4, Meshtastic drives it high), screen power (P5), screen reset (P6, pulsed by the display code), GNSS power (P13), SD power (P14), battery ADC enable (P15); low = touch INT (P3, low while the touch reset is released picks GT911 address 0x5D), touch reset (P8, released by the display code), GNSS reset (P9, active high: held 20 ms, then released), user LED (P10), USB OTG (P11), audio amp (P12). Screen: 2.8\" NV3031B 240x320 on QSPI (SCLK 42, D0-D3 41/40/39/38, CS 46, SPI mode 3), landscape MADCTL 0xA0, inversion off, 160x120 UI at 2x; LP5814 backlight at 0x2C; GT911 touch at 0x5D (screen x = 319 - raw y, y = raw x). L76K GPS on ESP RX 18 / TX 17 at 9600. SD card on 1-bit SDMMC (CLK 2, CMD 3, D0 1). BOOT button GPIO0. SX1262 LoRa on its own SPI3 bus (SCK 4, MOSI 6, MISO 5; CS 21, BUSY 8, DIO1 9, RST 7), TCXO 3.0 V on DIO3, DIO2 drives the RF switch. Battery through a 1:2 divider on ADS1115 0x48 AIN0 (enabled by P15). Not used: AW35615 USB-C controller (charge state), ES8311 audio, Grove power. Pins from Meshtastic firmware variants/esp32s3/seeed_wio_tracker_L2 (variant.h, variant.cpp) and device-ui LGFX_WIO_TRACKER_L2.h; panel sequence from LovyanGFX 1.2.35 Panel_NV3031B",
+   "flash": {
+    "mode": "dio",
+    "freq": "80m",
+    "size": "8MB"
+   },
+   "files": [
+    {
+     "address": 0,
+     "path": "seeed-wio-tracker-l2/bootloader.bin",
+     "kind": "bootloader",
+     "size": 20576,
+     "sha256": "dd80df2bac2e6d3d85993cac8c1ca6e7f840f29a47d1d2ae1cb52dc87b659c1a"
+    },
+    {
+     "address": 32768,
+     "path": "seeed-wio-tracker-l2/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "fa1c5c28f3f75cdf9987da763ffe7a07a377031ef229a882a44511be127be1f4"
+    },
+    {
+     "address": 65536,
+     "path": "seeed-wio-tracker-l2/ota_data_initial.bin",
+     "kind": "otadata",
+     "size": 8192,
+     "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+     "address": 131072,
+     "path": "seeed-wio-tracker-l2/app.bin",
+     "kind": "app",
+     "size": 1348656,
+     "sha256": "61798169a0ea44e92112cffd6032987db310ce4ac29803de5256f8296b05781d"
     }
    ]
   },
@@ -639,22 +888,29 @@
      "address": 8192,
      "path": "xiao-c5-node/bootloader.bin",
      "kind": "bootloader",
-     "size": 21776,
-     "sha256": "d176aa22bfa7db4ff3c6068806a8e61cf4a2534862867b6f62b9f78f469c011c"
+     "size": 21920,
+     "sha256": "f17dc2e7c36bed8f5d90439b05e9b168fdfa32b4d0c875d2cad562da7bbcd6c7"
     },
     {
      "address": 32768,
      "path": "xiao-c5-node/partition-table.bin",
      "kind": "partition",
      "size": 3072,
-     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+     "sha256": "1f632ac4a2b1dfb07eb10d1dca61cc63b73e6566a6a07cfadecbaa4fa4d6d9c8"
     },
     {
      "address": 65536,
+     "path": "xiao-c5-node/ota_data_initial.bin",
+     "kind": "otadata",
+     "size": 8192,
+     "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+     "address": 131072,
      "path": "xiao-c5-node/app.bin",
      "kind": "app",
-     "size": 1247696,
-     "sha256": "6a2e5ebcd1bca374ae99fee1289956a0a3a7ad1d420df40fbe091e0d51d4cb62"
+     "size": 1393728,
+     "sha256": "16a239c82d90337842b96cf90f7dc0aa3cb149703b039283ad48c52b37aa0639"
     }
    ]
   },
@@ -680,22 +936,29 @@
      "address": 8192,
      "path": "esp32c5-devkit/bootloader.bin",
      "kind": "bootloader",
-     "size": 21776,
-     "sha256": "1ba84ef02efcdb10958b27f04c0f45d1a2719e23f23970cb4f45551ec7a958aa"
+     "size": 21920,
+     "sha256": "fb435e575e9b3f46250d6d00baeb9c02ec582d12c15ee2d1ffb15325e6adcefa"
     },
     {
      "address": 32768,
      "path": "esp32c5-devkit/partition-table.bin",
      "kind": "partition",
      "size": 3072,
-     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+     "sha256": "1f632ac4a2b1dfb07eb10d1dca61cc63b73e6566a6a07cfadecbaa4fa4d6d9c8"
     },
     {
      "address": 65536,
+     "path": "esp32c5-devkit/ota_data_initial.bin",
+     "kind": "otadata",
+     "size": 8192,
+     "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+     "address": 131072,
      "path": "esp32c5-devkit/app.bin",
      "kind": "app",
-     "size": 1247696,
-     "sha256": "2522ef73ba3a9fcc805646e6dfd7206cdd912ffe935120b175818c07bb913934"
+     "size": 1393728,
+     "sha256": "22ccae719ec30717d4e2c5deada8a7495ad48f8dc3628c2a8416e77a7319ef9e"
     }
    ]
   },
@@ -721,22 +984,77 @@
      "address": 4096,
      "path": "esp32-generic/bootloader.bin",
      "kind": "bootloader",
-     "size": 26000,
-     "sha256": "b01c42f3dc0abd4872505d64f58fce478fb2cc97a7822f4919aea141b9fc257a"
+     "size": 26080,
+     "sha256": "29990d3d1daacdffc0e532ef8e0e8c0deddba6a3688a5d94979d07161acc7ac3"
     },
     {
      "address": 32768,
      "path": "esp32-generic/partition-table.bin",
      "kind": "partition",
      "size": 3072,
-     "sha256": "73c0b5c3e5fcba3a151cc70c453c93dd5f4798899e7f2f8cca76da1f32ffc501"
+     "sha256": "1f632ac4a2b1dfb07eb10d1dca61cc63b73e6566a6a07cfadecbaa4fa4d6d9c8"
     },
     {
      "address": 65536,
+     "path": "esp32-generic/ota_data_initial.bin",
+     "kind": "otadata",
+     "size": 8192,
+     "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+     "address": 131072,
      "path": "esp32-generic/app.bin",
      "kind": "app",
-     "size": 972992,
-     "sha256": "bc1ca41388367a8ab80f62c8a21a7b1cf77aff4f2b678ce5650d98e603d4cf64"
+     "size": 1100352,
+     "sha256": "1029e133d0634f92f97eba330f5f06ab7cb9643376495095cc3ce279d3640371"
+    }
+   ]
+  },
+  {
+   "id": "heltec-wifi-lora32-v4",
+   "name": "Heltec WiFi LoRa 32 V4, LoRa only (user 2026-11-30",
+   "chip": "esp32s3",
+   "console": "usbjtag",
+   "untested": false,
+   "screen": true,
+   "sd": false,
+   "gps": true,
+   "band": "2g4",
+   "role": "off",
+   "notes": "Heltec WiFi LoRa 32 V4, LoRa only (user 2026-11-30: strictly a LoRa node and scanner, no Wi-Fi or BLE scanning) (ESP32-S3R2, 16 MB flash, 2 MB PSRAM, native USB). SX1262 on its own SPI (SCK 9, MOSI 10, MISO 11; CS 8, BUSY 13, RST 12, DIO1 14), TCXO 1.8 V on DIO3, DIO2 drives the RF switch; RF front end GC1109 (V4.2) or KCT8103L (V4.3) (power GPIO 7, detect/enable GPIO 2, GC1109 CPS 46, KCT8103L CTX 5), ~11 dB of PA gain. Vext GPIO 36 (active low) powers the OLED and the front end. PRG button GPIO 0. Battery on ADC GPIO 1 through a 4.9 divider (x1.045 calibration = 5.12), 2.5 dB range, divider switched on by GPIO 37 high. GPS header (L76K / CM121 expansion kit, 9600): ESP RX 39 / TX 38, enable GPIO 34 active low, reset 42 (held high = run), standby 40 (high = awake), PPS 41 not used. 0.96\" SSD1306 128x64 OLED at 0x3C on I2C 17/18, reset 21: its own pages (LORA / GPS); PRG tap = next page, double tap = back. Not used: LED GPIO 35. Pins from Meshtastic firmware variants/esp32s3/heltec_v4 (variant.h, pins_arduino.h, LoRaFEMInterface.cpp)",
+   "flash": {
+    "mode": "dio",
+    "freq": "80m",
+    "size": "16MB"
+   },
+   "files": [
+    {
+     "address": 0,
+     "path": "heltec-wifi-lora32-v4/bootloader.bin",
+     "kind": "bootloader",
+     "size": 20576,
+     "sha256": "9ed3024c9f75941458c7b229e1cf1664f516b118a7ccb4ae188b0980c81158e1"
+    },
+    {
+     "address": 32768,
+     "path": "heltec-wifi-lora32-v4/partition-table.bin",
+     "kind": "partition",
+     "size": 3072,
+     "sha256": "fa1c5c28f3f75cdf9987da763ffe7a07a377031ef229a882a44511be127be1f4"
+    },
+    {
+     "address": 65536,
+     "path": "heltec-wifi-lora32-v4/ota_data_initial.bin",
+     "kind": "otadata",
+     "size": 8192,
+     "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+    },
+    {
+     "address": 131072,
+     "path": "heltec-wifi-lora32-v4/app.bin",
+     "kind": "app",
+     "size": 1169728,
+     "sha256": "44db7d3900737d15ade449deae68f5fb4480123c2868e278b543d1c7185dbb9a"
     }
    ]
   },
@@ -770,7 +1088,7 @@
      "path": "rune-link/rune-link-t-dongle-c5/bootloader.bin",
      "kind": "bootloader",
      "size": 14672,
-     "sha256": "620567d403864e7c3fcdcfe35e7f8c18b12afd497c49f10f88322fc4691c267f"
+     "sha256": "6d0753d1895353871d22d388cc3c0e83f03b57552279bdd529cca2b88f83c7e7"
     },
     {
      "address": 32768,
@@ -784,7 +1102,7 @@
      "path": "rune-link/rune-link-t-dongle-c5/rune-link.bin",
      "kind": "app",
      "size": 1293744,
-     "sha256": "2af48ed9089a8a06c7b556c1e43dbddf6e847572b20efd453d1a5464b0793de0"
+     "sha256": "dcbba161748e3f16d6a6b797b97186bbfcbf8e88188ae4145b0c840820df58e4"
     }
    ]
   },
@@ -818,7 +1136,7 @@
      "path": "rune-link/rune-link-t-dongle-s3/bootloader.bin",
      "kind": "bootloader",
      "size": 13664,
-     "sha256": "d27284235d1b57059d658ab5ba938e19f153b17f78a2aba8165612fe78f710ac"
+     "sha256": "23095a4ef00b965e9efe139086bcab7fbbaed03195de45a4612426fcc124b745"
     },
     {
      "address": 32768,
@@ -832,7 +1150,7 @@
      "path": "rune-link/rune-link-t-dongle-s3/rune-link.bin",
      "kind": "app",
      "size": 1003632,
-     "sha256": "ab9b18f4b98fbf36de8f4365b7db6a07c23e776e9ce418a71f59cc9ec6ba32d1"
+     "sha256": "5ffa48752eb4870276c08c371445717ca7f92f938a8e39fbcb2ccdbeddfb0616"
     }
    ]
   },
@@ -866,7 +1184,7 @@
      "path": "rune-link/rune-link-xiao-c5/bootloader.bin",
      "kind": "bootloader",
      "size": 14672,
-     "sha256": "144d35585fccd3d6ec11248ae51cafbbea5b77b358585dfa817e7f4cc3bd0f4e"
+     "sha256": "e9f3c3d0bd1238803808f27766a4cb38a5c94c2a31b860ceeae708410f0cebdd"
     },
     {
      "address": 32768,
@@ -880,7 +1198,7 @@
      "path": "rune-link/rune-link-xiao-c5/rune-link.bin",
      "kind": "app",
      "size": 1276144,
-     "sha256": "7c7d336cc5baac49cbe4be93574b3d73c59ee88b603f3cdeea5349c47ad0ae2d"
+     "sha256": "2745d9e430dab7a541172ea89f66cfc2a34f9348248843c9c568e216a8612aa4"
     }
    ]
   },
@@ -912,7 +1230,7 @@
      "path": "rune-link/rune-link-xiao-s3/bootloader.bin",
      "kind": "bootloader",
      "size": 13664,
-     "sha256": "2e7cb853433895d476c9fe671c77407c30d2af1c61d8f19dc8c9fa29fa9729a9"
+     "sha256": "ec2e1c7de6027b8e792608805bf780d47a222c77e642bef4a6c25770b8b1b0b6"
     },
     {
      "address": 32768,
@@ -926,7 +1244,7 @@
      "path": "rune-link/rune-link-xiao-s3/rune-link.bin",
      "kind": "app",
      "size": 984512,
-     "sha256": "46beb1de75275b158bb792db1da96d0329447d10c5d66fef9a68ac1f9c0e5a89"
+     "sha256": "707a00fe39d8c0c121044219d924d443f4d8411a055a41846ceab903e345dde1"
     }
    ]
   },
@@ -948,7 +1266,7 @@
    ],
    "bundle": true,
    "minFlash": 16777216,
-   "version": "0.5.0 + sigil-sense 1.1",
+   "version": "0.5.0 + sigil-sense 1.2",
    "flash": {
     "mode": "dio",
     "freq": "80m",
@@ -960,7 +1278,7 @@
      "path": "rune-link/rune-link-bundle-t-dongle-c5/bootloader.bin",
      "kind": "bootloader",
      "size": 14672,
-     "sha256": "8cc728428fc9e2a4843722e4fff8576ec1be1948591d0ad0334127f2670737d8"
+     "sha256": "caac92d0bc455811de9d3b87b2a206522864bf0c7450f1fe85653e114abf17bc"
     },
     {
      "address": 32768,
@@ -981,14 +1299,14 @@
      "path": "rune-link/rune-link-bundle-t-dongle-c5/rune-link.bin",
      "kind": "app",
      "size": 1303152,
-     "sha256": "f19960551daac39bf4428b5208100e7e5b9424c9e1b5ca79027f39db8a8193e1"
+     "sha256": "da9b440d181f481203905ab8929edb4ad2418978f0e850765fffd9a8e4ffcdb9"
     },
     {
      "address": 2228224,
      "path": "rune-link/rune-link-bundle-t-dongle-c5/sigil-sense.bin",
      "kind": "app",
-     "size": 1632544,
-     "sha256": "aa37b50f72c9bff89b265f4017d500dab8944383cb325cf62ae2cce4c8a2d5ac"
+     "size": 1633456,
+     "sha256": "7bb3782fa11da74c7d5ba72b8fa79a0e0dc48ea45d647d41d01e7c7b14eb344f"
     }
    ]
   },
@@ -1010,7 +1328,7 @@
    ],
    "bundle": true,
    "minFlash": 16777216,
-   "version": "0.5.0 + sigil-sense 1.1",
+   "version": "0.5.0 + sigil-sense 1.2",
    "flash": {
     "mode": "dio",
     "freq": "80m",
@@ -1022,7 +1340,7 @@
      "path": "rune-link/rune-link-bundle-t-dongle-s3/bootloader.bin",
      "kind": "bootloader",
      "size": 13664,
-     "sha256": "ffd205c2807210c0b9e94fb307d6b9f224982a52ee192b71eb43e8c8a44406ae"
+     "sha256": "32b5136de25ecd60c133be37d42a3d335eeaad373b122f3f47bd2a9da03da4c6"
     },
     {
      "address": 32768,
@@ -1043,14 +1361,14 @@
      "path": "rune-link/rune-link-bundle-t-dongle-s3/rune-link.bin",
      "kind": "app",
      "size": 1014096,
-     "sha256": "67d7dec983f00495179b7c69725b882a6ac0c71c4a6367c6fb2dd41eb8edd3ca"
+     "sha256": "2dca09d2b67a49ebde7151e9168cd713e3529857d9a4b0080d3e670af88d72b4"
     },
     {
      "address": 2228224,
      "path": "rune-link/rune-link-bundle-t-dongle-s3/sigil-sense.bin",
      "kind": "app",
-     "size": 1284784,
-     "sha256": "58addfbe21e6ff175a3011feb493327239d9749319e085711fa9b6775d6594c6"
+     "size": 1285568,
+     "sha256": "a004e885bcb42922f61ebe80686002863290514d590b3953690240988a24abfc"
     }
    ]
   }
